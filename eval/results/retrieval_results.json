@@ -1,0 +1,4027 @@
+{
+  "n_questions": 44,
+  "results": {
+    "bm25@w250": {
+      "summary": {
+        "hit@1": {
+          "mean": 0.6136363636363636,
+          "ci95": [
+            0.4772727272727273,
+            0.75
+          ]
+        },
+        "hit@3": {
+          "mean": 0.8181818181818182,
+          "ci95": [
+            0.7045454545454546,
+            0.9318181818181818
+          ]
+        },
+        "hit@5": {
+          "mean": 0.8636363636363636,
+          "ci95": [
+            0.75,
+            0.9545454545454546
+          ]
+        },
+        "mrr": {
+          "mean": 0.7172979797979798,
+          "ci95": [
+            0.6016287878787878,
+            0.8222316919191919
+          ]
+        }
+      },
+      "per_question": [
+        {
+          "id": "q01",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0066",
+            "ich-e9:0097",
+            "ich-e9:0068",
+            "ich-e9:0065",
+            "ich-e9-r1:0003"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q02",
+          "mrr": 0.0,
+          "top_chunks": [
+            "fda-adaptive:0017",
+            "fda-adaptive:0007",
+            "fda-multiple-endpoints:0011",
+            "fda-noninferiority:0046",
+            "fda-multiple-endpoints:0010"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q03",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0023",
+            "ich-e9:0062",
+            "ich-e9:0025",
+            "ich-e9:0096",
+            "ich-e9:0027"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q04",
+          "mrr": 0.2,
+          "top_chunks": [
+            "ich-e9-r1:0003",
+            "ich-e9-r1:0018",
+            "ich-e9:0037",
+            "ich-e9:0036",
+            "ich-e9:0049"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q05",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0029",
+            "ich-e9:0027",
+            "ich-e9:0030",
+            "fda-covariates:0015",
+            "ich-e9:0093"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q06",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0020",
+            "ich-e9:0019",
+            "ich-e9:0101",
+            "ich-e9:0017",
+            "ich-e9:0016"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q07",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0043",
+            "ich-e9:0045",
+            "ich-e9-r1:0028",
+            "ich-e9:0046",
+            "ich-e9:0044"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q08",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0010",
+            "ich-e9-r1:0024",
+            "ich-e9-r1:0020",
+            "ich-e9-r1:0009",
+            "ich-e9-r1:0022"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q09",
+          "mrr": 0.16666666666666666,
+          "top_chunks": [
+            "ich-e9-r1:0043",
+            "ich-e9-r1:0001",
+            "ich-e9-r1:0002",
+            "ich-e9-r1:0030",
+            "ich-e9-r1:0024"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q10",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0015",
+            "ich-e9-r1:0021",
+            "ich-e9-r1:0014",
+            "ich-e9-r1:0036",
+            "ich-e9-r1:0037"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q11",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0015",
+            "ich-e9-r1:0016",
+            "ich-e9-r1:0036",
+            "ich-e9-r1:0017",
+            "ich-e9-r1:0037"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q12",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0017",
+            "ich-e9-r1:0012",
+            "ich-e9-r1:0019",
+            "ich-e9-r1:0021",
+            "ich-e9-r1:0018"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q13",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0018",
+            "ich-e9-r1:0037",
+            "ich-e9-r1:0014",
+            "ich-e9-r1:0019",
+            "ich-e9-r1:0038"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q14",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0019",
+            "ich-e9-r1:0033",
+            "ich-e9-r1:0036",
+            "ich-e9-r1:0026",
+            "ich-e9-r1:0028"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q15",
+          "mrr": 0.0,
+          "top_chunks": [
+            "ich-e9-r1:0001",
+            "ich-e9-r1:0002",
+            "ich-e9-r1:0009",
+            "ich-e9-r1:0007",
+            "ich-e9-r1:0008"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q16",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0041",
+            "ich-e9-r1:0042",
+            "ich-e9-r1:0040",
+            "ich-e9-r1:0002",
+            "ich-e9-r1:0001"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q17",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "fda-covariates:0003",
+            "fda-covariates:0001",
+            "fda-covariates:0006",
+            "fda-covariates:0004",
+            "fda-covariates:0005"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q18",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-covariates:0006",
+            "fda-covariates:0004",
+            "fda-covariates:0003",
+            "fda-covariates:0007",
+            "ich-e9:0079"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q19",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-covariates:0008",
+            "fda-covariates:0014",
+            "fda-covariates:0010",
+            "fda-covariates:0013",
+            "fda-covariates:0015"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q20",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "fda-covariates:0013",
+            "fda-covariates:0012",
+            "fda-covariates:0009",
+            "fda-covariates:0007",
+            "fda-covariates:0004"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q21",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-covariates:0007",
+            "fda-covariates:0006",
+            "fda-covariates:0012",
+            "fda-multiple-endpoints:0021",
+            "ich-e9:0079"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q22",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-covariates:0002",
+            "fda-covariates:0004",
+            "fda-covariates:0001",
+            "fda-covariates:0005",
+            "fda-covariates:0006"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q23",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0012",
+            "fda-noninferiority:0077",
+            "fda-multiple-endpoints:0014",
+            "fda-multiple-endpoints:0015",
+            "fda-adaptive:0050"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q24",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-multiple-endpoints:0059",
+            "fda-multiple-endpoints:0050",
+            "fda-multiple-endpoints:0060",
+            "fda-multiple-endpoints:0051",
+            "fda-multiple-endpoints:0054"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q25",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "fda-multiple-endpoints:0057",
+            "fda-multiple-endpoints:0049",
+            "fda-multiple-endpoints:0045",
+            "fda-multiple-endpoints:0044",
+            "fda-multiple-endpoints:0048"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q26",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0045",
+            "fda-multiple-endpoints:0044",
+            "fda-multiple-endpoints:0047",
+            "fda-multiple-endpoints:0046",
+            "fda-multiple-endpoints:0043"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q27",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0021",
+            "fda-noninferiority:0077",
+            "fda-multiple-endpoints:0013",
+            "fda-multiple-endpoints:0022",
+            "fda-multiple-endpoints:0012"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q28",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0036",
+            "fda-multiple-endpoints:0035",
+            "fda-multiple-endpoints:0002",
+            "fda-multiple-endpoints:0057",
+            "ich-e9:0086"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q29",
+          "mrr": 0.1111111111111111,
+          "top_chunks": [
+            "fda-multiple-endpoints:0031",
+            "fda-multiple-endpoints:0026",
+            "fda-multiple-endpoints:0027",
+            "fda-multiple-endpoints:0028",
+            "fda-multiple-endpoints:0033"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q30",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0046",
+            "fda-multiple-endpoints:0047",
+            "fda-multiple-endpoints:0048",
+            "fda-multiple-endpoints:0040",
+            "fda-multiple-endpoints:0044"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q31",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-multiple-endpoints:0001",
+            "fda-multiple-endpoints:0017",
+            "fda-adaptive:0059",
+            "fda-multiple-endpoints:0000",
+            "fda-adaptive:0060"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q32",
+          "mrr": 0.16666666666666666,
+          "top_chunks": [
+            "fda-adaptive:0072",
+            "fda-adaptive:0045",
+            "fda-adaptive:0002",
+            "fda-adaptive:0071",
+            "fda-adaptive:0016"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q33",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "fda-adaptive:0033",
+            "fda-adaptive:0034",
+            "fda-adaptive:0018",
+            "fda-adaptive:0021",
+            "fda-adaptive:0025"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q34",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0037",
+            "fda-adaptive:0038",
+            "fda-adaptive:0039",
+            "fda-adaptive:0009",
+            "fda-adaptive:0001"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q35",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0044",
+            "fda-adaptive:0043",
+            "fda-adaptive:0037",
+            "fda-adaptive:0010",
+            "fda-adaptive:0068"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q36",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0040",
+            "fda-adaptive:0082",
+            "ich-e9:0031",
+            "ich-e9:0006",
+            "fda-adaptive:0013"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q37",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0046",
+            "fda-adaptive:0002",
+            "fda-adaptive:0045",
+            "fda-adaptive:0003",
+            "fda-adaptive:0047"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q38",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0042",
+            "ich-e9:0047",
+            "fda-adaptive:0080",
+            "fda-adaptive:0012",
+            "fda-adaptive:0040"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q39",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "fda-noninferiority:0073",
+            "fda-noninferiority:0011",
+            "fda-noninferiority:0009",
+            "fda-noninferiority:0014",
+            "fda-noninferiority:0020"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q40",
+          "mrr": 0.0,
+          "top_chunks": [
+            "fda-noninferiority:0081",
+            "fda-noninferiority:0038",
+            "fda-noninferiority:0072",
+            "fda-noninferiority:0073",
+            "fda-noninferiority:0067"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q41",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-noninferiority:0054",
+            "fda-noninferiority:0020",
+            "fda-noninferiority:0024",
+            "fda-noninferiority:0065",
+            "fda-noninferiority:0019"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q42",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-noninferiority:0006",
+            "fda-noninferiority:0015",
+            "fda-noninferiority:0022",
+            "fda-noninferiority:0077",
+            "fda-noninferiority:0005"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q43",
+          "mrr": 0.25,
+          "top_chunks": [
+            "fda-noninferiority:0097",
+            "fda-noninferiority:0070",
+            "fda-noninferiority:0071",
+            "fda-noninferiority:0041",
+            "fda-noninferiority:0098"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q44",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-noninferiority:0022",
+            "fda-noninferiority:0023",
+            "fda-noninferiority:0015",
+            "fda-noninferiority:0087",
+            "fda-noninferiority:0107"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        }
+      ]
+    },
+    "vector@w250": {
+      "summary": {
+        "hit@1": {
+          "mean": 0.45454545454545453,
+          "ci95": [
+            0.3181818181818182,
+            0.5909090909090909
+          ]
+        },
+        "hit@3": {
+          "mean": 0.7727272727272727,
+          "ci95": [
+            0.6590909090909091,
+            0.8863636363636364
+          ]
+        },
+        "hit@5": {
+          "mean": 0.8636363636363636,
+          "ci95": [
+            0.75,
+            0.9545454545454546
+          ]
+        },
+        "mrr": {
+          "mean": 0.6322871572871572,
+          "ci95": [
+            0.529869227994228,
+            0.7356218434343433
+          ]
+        }
+      },
+      "per_question": [
+        {
+          "id": "q01",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0066",
+            "ich-e9-r1:0003",
+            "ich-e9-r1:0006",
+            "ich-e9-r1:0029",
+            "fda-multiple-endpoints:0003"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q02",
+          "mrr": 0.0,
+          "top_chunks": [
+            "fda-noninferiority:0046",
+            "fda-multiple-endpoints:0011",
+            "fda-multiple-endpoints:0010",
+            "fda-multiple-endpoints:0013",
+            "fda-multiple-endpoints:0003"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q03",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0023",
+            "ich-e9:0024",
+            "ich-e9:0025",
+            "ich-e9:0096",
+            "ich-e9:0026"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q04",
+          "mrr": 0.5,
+          "top_chunks": [
+            "ich-e9:0037",
+            "ich-e9:0049",
+            "ich-e9-r1:0004",
+            "ich-e9:0009",
+            "ich-e9:0083"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q05",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0029",
+            "ich-e9:0027",
+            "ich-e9:0028",
+            "fda-adaptive:0044",
+            "fda-adaptive:0025"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q06",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0020",
+            "ich-e9:0019",
+            "ich-e9:0021",
+            "ich-e9:0016",
+            "ich-e9:0015"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q07",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0046",
+            "ich-e9:0045",
+            "fda-noninferiority:0073",
+            "fda-noninferiority:0034",
+            "fda-noninferiority:0065"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q08",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0010",
+            "ich-e9-r1:0025",
+            "ich-e9-r1:0009",
+            "ich-e9-r1:0044",
+            "ich-e9-r1:0034"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q09",
+          "mrr": 0.5,
+          "top_chunks": [
+            "ich-e9-r1:0014",
+            "ich-e9-r1:0010",
+            "ich-e9-r1:0045",
+            "ich-e9-r1:0036",
+            "ich-e9-r1:0013"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q10",
+          "mrr": 0.16666666666666666,
+          "top_chunks": [
+            "ich-e9-r1:0024",
+            "ich-e9-r1:0011",
+            "ich-e9-r1:0036",
+            "ich-e9-r1:0021",
+            "ich-e9-r1:0045"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q11",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0016",
+            "ich-e9-r1:0014",
+            "ich-e9-r1:0036",
+            "ich-e9-r1:0015",
+            "ich-e9-r1:0024"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q12",
+          "mrr": 0.5,
+          "top_chunks": [
+            "ich-e9-r1:0014",
+            "ich-e9-r1:0017",
+            "ich-e9-r1:0012",
+            "ich-e9-r1:0015",
+            "ich-e9-r1:0011"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q13",
+          "mrr": 0.14285714285714285,
+          "top_chunks": [
+            "ich-e9-r1:0024",
+            "ich-e9-r1:0013",
+            "ich-e9-r1:0011",
+            "ich-e9-r1:0010",
+            "ich-e9-r1:0014"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q14",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0021",
+            "ich-e9-r1:0019",
+            "ich-e9-r1:0038",
+            "ich-e9:0029",
+            "ich-e9-r1:0046"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q15",
+          "mrr": 0.2,
+          "top_chunks": [
+            "ich-e9-r1:0044",
+            "ich-e9-r1:0041",
+            "ich-e9-r1:0009",
+            "ich-e9-r1:0040",
+            "ich-e9-r1:0035"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q16",
+          "mrr": 0.5,
+          "top_chunks": [
+            "ich-e9-r1:0042",
+            "ich-e9-r1:0041",
+            "ich-e9-r1:0040",
+            "ich-e9-r1:0046",
+            "ich-e9-r1:0037"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q17",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-covariates:0006",
+            "fda-covariates:0003",
+            "fda-covariates:0005",
+            "fda-covariates:0016",
+            "fda-covariates:0007"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q18",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-covariates:0006",
+            "fda-covariates:0004",
+            "fda-covariates:0005",
+            "fda-covariates:0007",
+            "fda-covariates:0013"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q19",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-covariates:0008",
+            "fda-covariates:0010",
+            "ich-e9-r1:0022",
+            "ich-e9-r1:0013",
+            "ich-e9:0042"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q20",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-covariates:0005",
+            "fda-covariates:0009",
+            "fda-covariates:0013",
+            "fda-covariates:0008",
+            "fda-covariates:0015"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q21",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-covariates:0006",
+            "fda-covariates:0005",
+            "fda-covariates:0007",
+            "ich-e9:0078",
+            "ich-e9:0076"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q22",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-covariates:0005",
+            "fda-covariates:0004",
+            "fda-covariates:0002",
+            "fda-covariates:0003",
+            "fda-covariates:0007"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q23",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-multiple-endpoints:0037",
+            "fda-multiple-endpoints:0012",
+            "fda-multiple-endpoints:0014",
+            "fda-multiple-endpoints:0038",
+            "fda-multiple-endpoints:0013"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q24",
+          "mrr": 0.25,
+          "top_chunks": [
+            "fda-multiple-endpoints:0036",
+            "fda-multiple-endpoints:0059",
+            "fda-multiple-endpoints:0060",
+            "fda-multiple-endpoints:0050",
+            "fda-multiple-endpoints:0057"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q25",
+          "mrr": 0.2,
+          "top_chunks": [
+            "fda-multiple-endpoints:0049",
+            "fda-multiple-endpoints:0057",
+            "fda-multiple-endpoints:0058",
+            "fda-multiple-endpoints:0059",
+            "fda-multiple-endpoints:0045"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q26",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0045",
+            "fda-multiple-endpoints:0044",
+            "fda-multiple-endpoints:0061",
+            "fda-multiple-endpoints:0043",
+            "fda-multiple-endpoints:0047"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q27",
+          "mrr": 0.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0013",
+            "fda-multiple-endpoints:0037",
+            "fda-multiple-endpoints:0012",
+            "fda-multiple-endpoints:0014",
+            "fda-multiple-endpoints:0011"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q28",
+          "mrr": 0.25,
+          "top_chunks": [
+            "fda-multiple-endpoints:0038",
+            "fda-multiple-endpoints:0015",
+            "ich-e9:0078",
+            "fda-multiple-endpoints:0036",
+            "fda-multiple-endpoints:0035"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q29",
+          "mrr": 0.1111111111111111,
+          "top_chunks": [
+            "fda-multiple-endpoints:0032",
+            "fda-multiple-endpoints:0029",
+            "fda-multiple-endpoints:0031",
+            "fda-multiple-endpoints:0033",
+            "fda-multiple-endpoints:0027"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q30",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0048",
+            "fda-multiple-endpoints:0047",
+            "fda-multiple-endpoints:0046",
+            "fda-multiple-endpoints:0040",
+            "fda-multiple-endpoints:0043"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q31",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0017",
+            "fda-multiple-endpoints:0001",
+            "fda-adaptive:0057",
+            "fda-multiple-endpoints:0015",
+            "fda-multiple-endpoints:0003"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q32",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0003",
+            "fda-adaptive:0004",
+            "fda-adaptive:0041",
+            "fda-adaptive:0014",
+            "fda-adaptive:0071"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q33",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "fda-adaptive:0033",
+            "fda-adaptive:0025",
+            "fda-adaptive:0018",
+            "fda-adaptive:0034",
+            "fda-adaptive:0011"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q34",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0037",
+            "fda-adaptive:0039",
+            "fda-adaptive:0009",
+            "fda-adaptive:0038",
+            "fda-adaptive:0014"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q35",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0044",
+            "fda-adaptive:0045",
+            "fda-adaptive:0043",
+            "fda-adaptive:0010",
+            "fda-adaptive:0025"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q36",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0040",
+            "fda-adaptive:0042",
+            "fda-adaptive:0061",
+            "fda-adaptive:0039",
+            "fda-adaptive:0064"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q37",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-adaptive:0014",
+            "fda-adaptive:0046",
+            "fda-adaptive:0054",
+            "fda-adaptive:0045",
+            "fda-adaptive:0008"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q38",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "fda-adaptive:0040",
+            "fda-adaptive:0060",
+            "fda-adaptive:0042",
+            "fda-adaptive:0041",
+            "fda-adaptive:0010"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q39",
+          "mrr": 0.16666666666666666,
+          "top_chunks": [
+            "fda-noninferiority:0011",
+            "fda-noninferiority:0073",
+            "fda-noninferiority:0014",
+            "fda-noninferiority:0077",
+            "fda-noninferiority:0007"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q40",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-noninferiority:0072",
+            "fda-noninferiority:0011",
+            "fda-noninferiority:0080",
+            "fda-noninferiority:0067",
+            "fda-noninferiority:0081"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q41",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-noninferiority:0076",
+            "fda-noninferiority:0020",
+            "fda-noninferiority:0007",
+            "fda-noninferiority:0115",
+            "fda-noninferiority:0077"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q42",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "fda-noninferiority:0022",
+            "fda-noninferiority:0076",
+            "fda-noninferiority:0005",
+            "fda-noninferiority:0077",
+            "fda-noninferiority:0007"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q43",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "fda-noninferiority:0071",
+            "fda-noninferiority:0070",
+            "fda-noninferiority:0031",
+            "fda-noninferiority:0041",
+            "fda-noninferiority:0097"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q44",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-noninferiority:0023",
+            "fda-noninferiority:0022",
+            "fda-noninferiority:0006",
+            "ich-e9:0081",
+            "fda-noninferiority:0044"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        }
+      ]
+    },
+    "hybrid@w250": {
+      "summary": {
+        "hit@1": {
+          "mean": 0.5909090909090909,
+          "ci95": [
+            0.45454545454545453,
+            0.7272727272727273
+          ]
+        },
+        "hit@3": {
+          "mean": 0.8181818181818182,
+          "ci95": [
+            0.7045454545454546,
+            0.9318181818181818
+          ]
+        },
+        "hit@5": {
+          "mean": 0.8863636363636364,
+          "ci95": [
+            0.7727272727272727,
+            0.9772727272727273
+          ]
+        },
+        "mrr": {
+          "mean": 0.7178661616161617,
+          "ci95": [
+            0.6137610479797979,
+            0.81572601010101
+          ]
+        }
+      },
+      "per_question": [
+        {
+          "id": "q01",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0066",
+            "ich-e9-r1:0003",
+            "ich-e9-r1:0006",
+            "ich-e9:0068",
+            "ich-e9:0000"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q02",
+          "mrr": 0.0,
+          "top_chunks": [
+            "fda-noninferiority:0046",
+            "fda-multiple-endpoints:0011",
+            "fda-multiple-endpoints:0010",
+            "fda-multiple-endpoints:0013",
+            "fda-adaptive:0017"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q03",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0023",
+            "ich-e9:0025",
+            "ich-e9:0096",
+            "ich-e9:0024",
+            "ich-e9:0026"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q04",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "ich-e9:0037",
+            "ich-e9-r1:0003",
+            "ich-e9:0049",
+            "ich-e9-r1:0004",
+            "ich-e9:0000"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q05",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0029",
+            "ich-e9:0027",
+            "fda-covariates:0015",
+            "ich-e9:0028",
+            "ich-e9:0030"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q06",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0020",
+            "ich-e9:0019",
+            "ich-e9:0021",
+            "ich-e9:0016",
+            "ich-e9:0101"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q07",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0045",
+            "ich-e9:0046",
+            "fda-noninferiority:0065",
+            "fda-noninferiority:0034",
+            "fda-noninferiority:0116"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q08",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0010",
+            "ich-e9-r1:0009",
+            "ich-e9-r1:0022",
+            "ich-e9-r1:0025",
+            "ich-e9-r1:0044"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q09",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0010",
+            "ich-e9-r1:0045",
+            "ich-e9-r1:0024",
+            "ich-e9-r1:0005",
+            "ich-e9-r1:0043"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q10",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "ich-e9-r1:0021",
+            "ich-e9-r1:0036",
+            "ich-e9-r1:0014",
+            "ich-e9-r1:0024",
+            "ich-e9-r1:0015"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q11",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0016",
+            "ich-e9-r1:0015",
+            "ich-e9-r1:0036",
+            "ich-e9-r1:0014",
+            "ich-e9-r1:0017"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q12",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0017",
+            "ich-e9-r1:0012",
+            "ich-e9-r1:0014",
+            "ich-e9-r1:0015",
+            "ich-e9-r1:0018"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q13",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0018",
+            "ich-e9-r1:0014",
+            "ich-e9-r1:0024",
+            "ich-e9-r1:0013",
+            "ich-e9-r1:0037"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q14",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0019",
+            "ich-e9-r1:0021",
+            "ich-e9-r1:0033",
+            "ich-e9-r1:0038",
+            "ich-e9-r1:0036"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q15",
+          "mrr": 0.1,
+          "top_chunks": [
+            "ich-e9-r1:0009",
+            "ich-e9-r1:0041",
+            "ich-e9-r1:0007",
+            "ich-e9-r1:0044",
+            "ich-e9-r1:0008"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q16",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0041",
+            "ich-e9-r1:0042",
+            "ich-e9-r1:0040",
+            "ich-e9-r1:0046",
+            "ich-e9-r1:0044"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q17",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-covariates:0003",
+            "fda-covariates:0006",
+            "fda-covariates:0005",
+            "fda-covariates:0004",
+            "fda-covariates:0016"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q18",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-covariates:0006",
+            "fda-covariates:0004",
+            "fda-covariates:0007",
+            "fda-covariates:0015",
+            "ich-e9:0079"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q19",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-covariates:0008",
+            "fda-covariates:0010",
+            "fda-covariates:0015",
+            "fda-covariates:0013",
+            "ich-e9-r1:0022"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q20",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-covariates:0013",
+            "fda-covariates:0009",
+            "fda-covariates:0005",
+            "fda-covariates:0008",
+            "fda-covariates:0004"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q21",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-covariates:0006",
+            "fda-covariates:0007",
+            "ich-e9:0079",
+            "fda-covariates:0005",
+            "fda-covariates:0003"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q22",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-covariates:0002",
+            "fda-covariates:0004",
+            "fda-covariates:0005",
+            "fda-covariates:0003",
+            "fda-covariates:0006"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q23",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0012",
+            "fda-multiple-endpoints:0014",
+            "fda-multiple-endpoints:0037",
+            "fda-multiple-endpoints:0015",
+            "fda-adaptive:0050"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q24",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-multiple-endpoints:0059",
+            "fda-multiple-endpoints:0050",
+            "fda-multiple-endpoints:0060",
+            "fda-multiple-endpoints:0054",
+            "fda-multiple-endpoints:0051"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q25",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "fda-multiple-endpoints:0057",
+            "fda-multiple-endpoints:0049",
+            "fda-multiple-endpoints:0045",
+            "fda-multiple-endpoints:0050",
+            "fda-multiple-endpoints:0060"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q26",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0045",
+            "fda-multiple-endpoints:0044",
+            "fda-multiple-endpoints:0047",
+            "fda-multiple-endpoints:0061",
+            "fda-multiple-endpoints:0043"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q27",
+          "mrr": 0.16666666666666666,
+          "top_chunks": [
+            "fda-multiple-endpoints:0013",
+            "fda-multiple-endpoints:0012",
+            "fda-multiple-endpoints:0037",
+            "fda-multiple-endpoints:0014",
+            "fda-multiple-endpoints:0024"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q28",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0036",
+            "fda-multiple-endpoints:0035",
+            "ich-e9:0078",
+            "fda-multiple-endpoints:0057",
+            "fda-multiple-endpoints:0038"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q29",
+          "mrr": 0.1111111111111111,
+          "top_chunks": [
+            "fda-multiple-endpoints:0031",
+            "fda-multiple-endpoints:0032",
+            "fda-multiple-endpoints:0027",
+            "fda-multiple-endpoints:0033",
+            "fda-multiple-endpoints:0029"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q30",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0046",
+            "fda-multiple-endpoints:0048",
+            "fda-multiple-endpoints:0047",
+            "fda-multiple-endpoints:0040",
+            "fda-multiple-endpoints:0044"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q31",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-multiple-endpoints:0001",
+            "fda-multiple-endpoints:0017",
+            "fda-multiple-endpoints:0003",
+            "fda-multiple-endpoints:0005",
+            "fda-multiple-endpoints:0054"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q32",
+          "mrr": 0.25,
+          "top_chunks": [
+            "fda-adaptive:0045",
+            "fda-adaptive:0072",
+            "fda-adaptive:0071",
+            "fda-adaptive:0003",
+            "fda-adaptive:0016"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q33",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "fda-adaptive:0033",
+            "fda-adaptive:0034",
+            "fda-adaptive:0018",
+            "fda-adaptive:0025",
+            "fda-adaptive:0023"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q34",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0037",
+            "fda-adaptive:0039",
+            "fda-adaptive:0038",
+            "fda-adaptive:0009",
+            "fda-adaptive:0001"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q35",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0044",
+            "fda-adaptive:0043",
+            "fda-adaptive:0010",
+            "fda-adaptive:0045",
+            "fda-adaptive:0025"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q36",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0040",
+            "ich-e9:0031",
+            "fda-adaptive:0042",
+            "fda-adaptive:0082",
+            "fda-adaptive:0039"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q37",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0046",
+            "fda-adaptive:0045",
+            "fda-adaptive:0014",
+            "fda-adaptive:0054",
+            "fda-adaptive:0072"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q38",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0042",
+            "fda-adaptive:0040",
+            "fda-adaptive:0041",
+            "fda-adaptive:0060",
+            "fda-adaptive:0012"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q39",
+          "mrr": 0.25,
+          "top_chunks": [
+            "fda-noninferiority:0073",
+            "fda-noninferiority:0011",
+            "fda-noninferiority:0014",
+            "fda-noninferiority:0009",
+            "fda-noninferiority:0065"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q40",
+          "mrr": 0.125,
+          "top_chunks": [
+            "fda-noninferiority:0072",
+            "fda-noninferiority:0081",
+            "fda-noninferiority:0067",
+            "fda-noninferiority:0080",
+            "fda-noninferiority:0073"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q41",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-noninferiority:0020",
+            "fda-noninferiority:0054",
+            "fda-noninferiority:0076",
+            "fda-noninferiority:0045",
+            "fda-noninferiority:0024"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q42",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-noninferiority:0022",
+            "fda-noninferiority:0006",
+            "fda-noninferiority:0005",
+            "fda-noninferiority:0077",
+            "fda-noninferiority:0015"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q43",
+          "mrr": 0.25,
+          "top_chunks": [
+            "fda-noninferiority:0071",
+            "fda-noninferiority:0070",
+            "fda-noninferiority:0097",
+            "fda-noninferiority:0041",
+            "fda-noninferiority:0031"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q44",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-noninferiority:0022",
+            "fda-noninferiority:0023",
+            "fda-noninferiority:0015",
+            "fda-noninferiority:0005",
+            "fda-noninferiority:0062"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        }
+      ]
+    },
+    "bm25@w500": {
+      "summary": {
+        "hit@1": {
+          "mean": 0.6363636363636364,
+          "ci95": [
+            0.5,
+            0.7727272727272727
+          ]
+        },
+        "hit@3": {
+          "mean": 0.8409090909090909,
+          "ci95": [
+            0.7272727272727273,
+            0.9318181818181818
+          ]
+        },
+        "hit@5": {
+          "mean": 0.8863636363636364,
+          "ci95": [
+            0.7727272727272727,
+            0.9772727272727273
+          ]
+        },
+        "mrr": {
+          "mean": 0.7438672438672438,
+          "ci95": [
+            0.6352723665223665,
+            0.8428030303030304
+          ]
+        }
+      },
+      "per_question": [
+        {
+          "id": "q01",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0033",
+            "ich-e9:0048",
+            "ich-e9:0034",
+            "ich-e9:0032",
+            "ich-e9-r1:0001"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q02",
+          "mrr": 0.25,
+          "top_chunks": [
+            "fda-adaptive:0003",
+            "fda-multiple-endpoints:0005",
+            "ich-e9:0027",
+            "ich-e9:0038",
+            "fda-adaptive:0008"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q03",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0011",
+            "ich-e9:0012",
+            "ich-e9:0010",
+            "ich-e9:0013",
+            "ich-e9:0031"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q04",
+          "mrr": 0.14285714285714285,
+          "top_chunks": [
+            "ich-e9:0017",
+            "ich-e9-r1:0008",
+            "ich-e9-r1:0001",
+            "ich-e9:0018",
+            "ich-e9-r1:0009"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q05",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0014",
+            "ich-e9:0013",
+            "ich-e9:0015",
+            "fda-covariates:0002",
+            "fda-covariates:0007"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q06",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0010",
+            "ich-e9:0009",
+            "ich-e9:0050",
+            "ich-e9:0008",
+            "fda-adaptive:0028"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q07",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0022",
+            "ich-e9-r1:0014",
+            "ich-e9:0021",
+            "ich-e9:0023",
+            "ich-e9:0000"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q08",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0005",
+            "ich-e9-r1:0004",
+            "ich-e9-r1:0012",
+            "ich-e9-r1:0010",
+            "ich-e9-r1:0020"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q09",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "ich-e9-r1:0021",
+            "ich-e9-r1:0000",
+            "ich-e9-r1:0022",
+            "ich-e9-r1:0001",
+            "ich-e9-r1:0012"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q10",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0007",
+            "ich-e9-r1:0018",
+            "ich-e9-r1:0013",
+            "ich-e9-r1:0010",
+            "ich-e9-r1:0014"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q11",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0007",
+            "ich-e9-r1:0008",
+            "ich-e9-r1:0018",
+            "ich-e9-r1:0017",
+            "ich-e9-r1:0013"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q12",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0008",
+            "ich-e9-r1:0009",
+            "ich-e9-r1:0006",
+            "ich-e9-r1:0005",
+            "ich-e9-r1:0010"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q13",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0009",
+            "ich-e9-r1:0018",
+            "ich-e9-r1:0007",
+            "ich-e9-r1:0014",
+            "ich-e9-r1:0012"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q14",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0009",
+            "ich-e9-r1:0018",
+            "ich-e9-r1:0016",
+            "ich-e9-r1:0014",
+            "ich-e9-r1:0012"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q15",
+          "mrr": 0.1111111111111111,
+          "top_chunks": [
+            "ich-e9-r1:0000",
+            "ich-e9-r1:0021",
+            "ich-e9-r1:0003",
+            "ich-e9-r1:0004",
+            "ich-e9-r1:0001"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q16",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0020",
+            "ich-e9-r1:0021",
+            "ich-e9-r1:0023",
+            "ich-e9-r1:0001",
+            "ich-e9-r1:0000"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q17",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-covariates:0002",
+            "fda-covariates:0001",
+            "fda-covariates:0000",
+            "fda-covariates:0008",
+            "fda-covariates:0003"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q18",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-covariates:0003",
+            "fda-covariates:0002",
+            "fda-covariates:0001",
+            "ich-e9:0039",
+            "fda-covariates:0006"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q19",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "fda-covariates:0005",
+            "fda-covariates:0007",
+            "fda-covariates:0004",
+            "fda-covariates:0006",
+            "fda-covariates:0003"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q20",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-covariates:0006",
+            "fda-covariates:0004",
+            "fda-covariates:0003",
+            "fda-covariates:0002",
+            "fda-covariates:0005"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q21",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-covariates:0003",
+            "fda-covariates:0006",
+            "ich-e9:0039",
+            "fda-covariates:0007",
+            "fda-covariates:0004"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q22",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-covariates:0002",
+            "fda-covariates:0001",
+            "fda-covariates:0004",
+            "fda-covariates:0000",
+            "fda-covariates:0003"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q23",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0006",
+            "fda-multiple-endpoints:0007",
+            "fda-noninferiority:0038",
+            "fda-adaptive:0025",
+            "fda-noninferiority:0042"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q24",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-multiple-endpoints:0029",
+            "fda-multiple-endpoints:0025",
+            "fda-multiple-endpoints:0024",
+            "fda-multiple-endpoints:0030",
+            "fda-multiple-endpoints:0027"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q25",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-multiple-endpoints:0028",
+            "fda-multiple-endpoints:0022",
+            "fda-multiple-endpoints:0024",
+            "fda-multiple-endpoints:0029",
+            "fda-multiple-endpoints:0018"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q26",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0022",
+            "fda-multiple-endpoints:0023",
+            "fda-multiple-endpoints:0021",
+            "fda-multiple-endpoints:0027",
+            "fda-multiple-endpoints:0024"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q27",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0010",
+            "fda-multiple-endpoints:0012",
+            "fda-multiple-endpoints:0006",
+            "fda-multiple-endpoints:0011",
+            "fda-noninferiority:0038"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q28",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0018",
+            "fda-multiple-endpoints:0019",
+            "fda-multiple-endpoints:0017",
+            "fda-multiple-endpoints:0001",
+            "ich-e9:0043"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q29",
+          "mrr": 0.16666666666666666,
+          "top_chunks": [
+            "fda-multiple-endpoints:0015",
+            "fda-multiple-endpoints:0013",
+            "fda-multiple-endpoints:0016",
+            "fda-multiple-endpoints:0014",
+            "ich-e9:0008"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q30",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0023",
+            "fda-multiple-endpoints:0024",
+            "fda-multiple-endpoints:0021",
+            "fda-multiple-endpoints:0022",
+            "fda-multiple-endpoints:0020"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q31",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0008",
+            "fda-adaptive:0029",
+            "fda-multiple-endpoints:0000",
+            "fda-multiple-endpoints:0009",
+            "fda-adaptive:0030"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q32",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "fda-adaptive:0035",
+            "fda-adaptive:0019",
+            "fda-adaptive:0001",
+            "fda-adaptive:0022",
+            "fda-adaptive:0007"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q33",
+          "mrr": 0.14285714285714285,
+          "top_chunks": [
+            "fda-adaptive:0012",
+            "fda-adaptive:0013",
+            "fda-adaptive:0016",
+            "fda-adaptive:0017",
+            "fda-adaptive:0011"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q34",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0018",
+            "fda-adaptive:0019",
+            "fda-adaptive:0004",
+            "fda-adaptive:0000",
+            "fda-adaptive:0012"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q35",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0022",
+            "fda-adaptive:0021",
+            "fda-adaptive:0020",
+            "fda-adaptive:0034",
+            "fda-adaptive:0018"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q36",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0020",
+            "fda-adaptive:0019",
+            "ich-e9:0003",
+            "ich-e9-r1:0004",
+            "ich-e9:0015"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q37",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0022",
+            "fda-adaptive:0023",
+            "fda-adaptive:0001",
+            "fda-adaptive:0007",
+            "fda-adaptive:0026"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q38",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0020",
+            "fda-adaptive:0021",
+            "fda-adaptive:0040",
+            "ich-e9:0023",
+            "fda-adaptive:0005"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q39",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "fda-noninferiority:0036",
+            "fda-noninferiority:0007",
+            "fda-noninferiority:0005",
+            "fda-noninferiority:0020",
+            "fda-noninferiority:0008"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q40",
+          "mrr": 0.0,
+          "top_chunks": [
+            "fda-noninferiority:0040",
+            "fda-noninferiority:0019",
+            "fda-noninferiority:0034",
+            "fda-noninferiority:0036",
+            "fda-noninferiority:0020"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q41",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "fda-noninferiority:0027",
+            "fda-noninferiority:0014",
+            "fda-noninferiority:0009",
+            "fda-noninferiority:0032",
+            "fda-noninferiority:0010"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q42",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-noninferiority:0003",
+            "fda-noninferiority:0007",
+            "fda-noninferiority:0010",
+            "fda-noninferiority:0011",
+            "fda-noninferiority:0002"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q43",
+          "mrr": 0.25,
+          "top_chunks": [
+            "fda-noninferiority:0035",
+            "fda-noninferiority:0048",
+            "fda-noninferiority:0049",
+            "fda-noninferiority:0015",
+            "fda-noninferiority:0020"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q44",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-noninferiority:0011",
+            "fda-noninferiority:0007",
+            "fda-noninferiority:0043",
+            "fda-noninferiority:0002",
+            "fda-noninferiority:0031"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        }
+      ]
+    },
+    "vector@w500": {
+      "summary": {
+        "hit@1": {
+          "mean": 0.4318181818181818,
+          "ci95": [
+            0.29545454545454547,
+            0.5681818181818182
+          ]
+        },
+        "hit@3": {
+          "mean": 0.7272727272727273,
+          "ci95": [
+            0.5909090909090909,
+            0.8636363636363636
+          ]
+        },
+        "hit@5": {
+          "mean": 0.9090909090909091,
+          "ci95": [
+            0.8181818181818182,
+            0.9772727272727273
+          ]
+        },
+        "mrr": {
+          "mean": 0.6136363636363636,
+          "ci95": [
+            0.5105776515151516,
+            0.718589015151515
+          ]
+        }
+      },
+      "per_question": [
+        {
+          "id": "q01",
+          "mrr": 0.25,
+          "top_chunks": [
+            "ich-e9-r1:0000",
+            "ich-e9-r1:0003",
+            "ich-e9:0000",
+            "ich-e9:0033",
+            "fda-multiple-endpoints:0002"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q02",
+          "mrr": 0.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0005",
+            "fda-multiple-endpoints:0006",
+            "fda-noninferiority:0023",
+            "fda-adaptive:0025",
+            "ich-e9:0027"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q03",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0012",
+            "ich-e9:0011",
+            "ich-e9:0013",
+            "ich-e9:0044",
+            "ich-e9:0048"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q04",
+          "mrr": 0.0,
+          "top_chunks": [
+            "ich-e9-r1:0002",
+            "ich-e9:0000",
+            "ich-e9:0019",
+            "ich-e9:0018",
+            "fda-multiple-endpoints:0002"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q05",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0014",
+            "fda-adaptive:0022",
+            "ich-e9-r1:0002",
+            "fda-covariates:0008",
+            "fda-adaptive:0010"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q06",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0010",
+            "ich-e9:0007",
+            "ich-e9:0008",
+            "ich-e9:0009",
+            "fda-adaptive:0028"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q07",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0023",
+            "fda-noninferiority:0036",
+            "fda-noninferiority:0017",
+            "fda-noninferiority:0058",
+            "fda-noninferiority:0020"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q08",
+          "mrr": 0.25,
+          "top_chunks": [
+            "ich-e9-r1:0022",
+            "ich-e9-r1:0017",
+            "ich-e9-r1:0011",
+            "ich-e9-r1:0005",
+            "ich-e9-r1:0004"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q09",
+          "mrr": 0.5,
+          "top_chunks": [
+            "ich-e9-r1:0007",
+            "ich-e9-r1:0005",
+            "ich-e9-r1:0018",
+            "ich-e9-r1:0006",
+            "ich-e9-r1:0012"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q10",
+          "mrr": 0.25,
+          "top_chunks": [
+            "ich-e9-r1:0018",
+            "ich-e9-r1:0012",
+            "ich-e9-r1:0005",
+            "ich-e9-r1:0007",
+            "ich-e9-r1:0006"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q11",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0008",
+            "ich-e9-r1:0007",
+            "ich-e9-r1:0018",
+            "ich-e9-r1:0012",
+            "ich-e9-r1:0005"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q12",
+          "mrr": 0.5,
+          "top_chunks": [
+            "ich-e9-r1:0006",
+            "ich-e9-r1:0007",
+            "ich-e9-r1:0009",
+            "ich-e9-r1:0005",
+            "ich-e9-r1:0008"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q13",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "ich-e9-r1:0012",
+            "ich-e9-r1:0005",
+            "ich-e9-r1:0007",
+            "ich-e9-r1:0006",
+            "ich-e9-r1:0018"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q14",
+          "mrr": 0.2,
+          "top_chunks": [
+            "ich-e9-r1:0019",
+            "fda-adaptive:0019",
+            "ich-e9-r1:0023",
+            "ich-e9-r1:0018",
+            "ich-e9-r1:0010"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q15",
+          "mrr": 0.25,
+          "top_chunks": [
+            "ich-e9-r1:0022",
+            "ich-e9-r1:0021",
+            "ich-e9-r1:0004",
+            "ich-e9-r1:0017",
+            "ich-e9-r1:0020"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q16",
+          "mrr": 0.5,
+          "top_chunks": [
+            "ich-e9-r1:0021",
+            "ich-e9-r1:0020",
+            "ich-e9-r1:0023",
+            "ich-e9-r1:0003",
+            "ich-e9-r1:0022"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q17",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-covariates:0003",
+            "fda-covariates:0008",
+            "fda-covariates:0002",
+            "fda-covariates:0001",
+            "fda-covariates:0007"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q18",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-covariates:0003",
+            "fda-covariates:0002",
+            "ich-e9:0039",
+            "fda-covariates:0008",
+            "ich-e9-r1:0003"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q19",
+          "mrr": 0.5,
+          "top_chunks": [
+            "ich-e9-r1:0011",
+            "fda-covariates:0004",
+            "fda-covariates:0006",
+            "ich-e9-r1:0002",
+            "fda-covariates:0005"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q20",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-covariates:0002",
+            "fda-covariates:0004",
+            "fda-covariates:0007",
+            "fda-covariates:0003",
+            "fda-covariates:0000"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q21",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-covariates:0003",
+            "ich-e9:0039",
+            "fda-covariates:0002",
+            "ich-e9:0038",
+            "ich-e9:0025"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q22",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-covariates:0002",
+            "fda-covariates:0003",
+            "fda-covariates:0001",
+            "ich-e9:0039",
+            "fda-covariates:0000"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q23",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-adaptive:0025",
+            "fda-multiple-endpoints:0006",
+            "fda-multiple-endpoints:0007",
+            "fda-multiple-endpoints:0019",
+            "fda-multiple-endpoints:0009"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q24",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0025",
+            "fda-multiple-endpoints:0030",
+            "fda-multiple-endpoints:0018",
+            "fda-multiple-endpoints:0027",
+            "fda-multiple-endpoints:0028"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q25",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "fda-multiple-endpoints:0029",
+            "fda-multiple-endpoints:0025",
+            "fda-multiple-endpoints:0021",
+            "fda-multiple-endpoints:0022",
+            "fda-multiple-endpoints:0030"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q26",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0022",
+            "fda-multiple-endpoints:0023",
+            "fda-multiple-endpoints:0031",
+            "fda-multiple-endpoints:0030",
+            "fda-multiple-endpoints:0021"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q27",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-multiple-endpoints:0006",
+            "fda-multiple-endpoints:0009",
+            "fda-multiple-endpoints:0007",
+            "fda-adaptive:0025",
+            "fda-multiple-endpoints:0005"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q28",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "fda-multiple-endpoints:0019",
+            "ich-e9:0039",
+            "fda-multiple-endpoints:0018",
+            "fda-multiple-endpoints:0007",
+            "fda-multiple-endpoints:0031"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q29",
+          "mrr": 0.16666666666666666,
+          "top_chunks": [
+            "fda-multiple-endpoints:0015",
+            "fda-multiple-endpoints:0016",
+            "fda-multiple-endpoints:0014",
+            "fda-multiple-endpoints:0017",
+            "fda-multiple-endpoints:0013"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q30",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0024",
+            "fda-multiple-endpoints:0023",
+            "fda-multiple-endpoints:0020",
+            "fda-multiple-endpoints:0022",
+            "ich-e9:0013"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q31",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0008",
+            "fda-multiple-endpoints:0002",
+            "fda-multiple-endpoints:0028",
+            "fda-adaptive:0028",
+            "fda-multiple-endpoints:0021"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q32",
+          "mrr": 0.2,
+          "top_chunks": [
+            "fda-adaptive:0007",
+            "fda-adaptive:0011",
+            "fda-adaptive:0034",
+            "fda-adaptive:0036",
+            "fda-adaptive:0002"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q33",
+          "mrr": 0.3333333333333333,
+          "top_chunks": [
+            "fda-adaptive:0016",
+            "fda-adaptive:0017",
+            "fda-adaptive:0009",
+            "fda-adaptive:0024",
+            "ich-e9:0025"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q34",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0019",
+            "fda-adaptive:0007",
+            "fda-adaptive:0018",
+            "fda-adaptive:0005",
+            "fda-adaptive:0002"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q35",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0022",
+            "fda-adaptive:0021",
+            "fda-adaptive:0005",
+            "fda-adaptive:0019",
+            "fda-adaptive:0010"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q36",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0020",
+            "fda-adaptive:0021",
+            "fda-adaptive:0022",
+            "fda-adaptive:0005",
+            "fda-adaptive:0011"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q37",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0023",
+            "fda-adaptive:0007",
+            "fda-adaptive:0027",
+            "fda-adaptive:0004",
+            "fda-adaptive:0036"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q38",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0020",
+            "fda-adaptive:0005",
+            "fda-adaptive:0021",
+            "fda-adaptive:0006",
+            "fda-adaptive:0030"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q39",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-noninferiority:0005",
+            "fda-noninferiority:0007",
+            "fda-noninferiority:0036",
+            "fda-noninferiority:0008",
+            "fda-noninferiority:0039"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q40",
+          "mrr": 0.1,
+          "top_chunks": [
+            "fda-noninferiority:0033",
+            "fda-noninferiority:0036",
+            "fda-noninferiority:0040",
+            "fda-noninferiority:0034",
+            "fda-noninferiority:0039"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q41",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-noninferiority:0038",
+            "fda-noninferiority:0010",
+            "ich-e9:0021",
+            "fda-noninferiority:0028",
+            "fda-noninferiority:0007"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q42",
+          "mrr": 0.25,
+          "top_chunks": [
+            "fda-noninferiority:0038",
+            "fda-noninferiority:0011",
+            "fda-noninferiority:0007",
+            "fda-noninferiority:0003",
+            "ich-e9:0022"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q43",
+          "mrr": 0.25,
+          "top_chunks": [
+            "fda-noninferiority:0035",
+            "fda-noninferiority:0034",
+            "fda-noninferiority:0049",
+            "fda-noninferiority:0016",
+            "fda-noninferiority:0032"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q44",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-noninferiority:0011",
+            "fda-noninferiority:0003",
+            "fda-noninferiority:0031",
+            "fda-noninferiority:0021",
+            "fda-noninferiority:0022"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        }
+      ]
+    },
+    "hybrid@w500": {
+      "summary": {
+        "hit@1": {
+          "mean": 0.5909090909090909,
+          "ci95": [
+            0.45454545454545453,
+            0.7272727272727273
+          ]
+        },
+        "hit@3": {
+          "mean": 0.7954545454545454,
+          "ci95": [
+            0.6818181818181818,
+            0.9090909090909091
+          ]
+        },
+        "hit@5": {
+          "mean": 0.8636363636363636,
+          "ci95": [
+            0.75,
+            0.9545454545454546
+          ]
+        },
+        "mrr": {
+          "mean": 0.7274891774891775,
+          "ci95": [
+            0.626511093073593,
+            0.8238636363636364
+          ]
+        }
+      },
+      "per_question": [
+        {
+          "id": "q01",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0033",
+            "ich-e9-r1:0003",
+            "ich-e9:0000",
+            "ich-e9-r1:0002",
+            "ich-e9-r1:0000"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q02",
+          "mrr": 0.16666666666666666,
+          "top_chunks": [
+            "fda-multiple-endpoints:0005",
+            "fda-multiple-endpoints:0006",
+            "ich-e9:0027",
+            "fda-noninferiority:0023",
+            "ich-e9:0023"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q03",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0011",
+            "ich-e9:0012",
+            "ich-e9:0013",
+            "ich-e9:0048",
+            "ich-e9:0030"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q04",
+          "mrr": 0.16666666666666666,
+          "top_chunks": [
+            "ich-e9:0000",
+            "ich-e9:0018",
+            "ich-e9-r1:0002",
+            "ich-e9-r1:0000",
+            "ich-e9:0017"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q05",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0014",
+            "ich-e9:0015",
+            "fda-covariates:0008",
+            "ich-e9:0013",
+            "fda-covariates:0007"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q06",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0010",
+            "ich-e9:0009",
+            "ich-e9:0008",
+            "ich-e9:0007",
+            "fda-adaptive:0028"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q07",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9:0023",
+            "ich-e9:0022",
+            "fda-noninferiority:0017",
+            "fda-noninferiority:0020",
+            "fda-noninferiority:0037"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q08",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0005",
+            "ich-e9-r1:0004",
+            "ich-e9-r1:0011",
+            "ich-e9-r1:0022",
+            "ich-e9-r1:0017"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q09",
+          "mrr": 0.5,
+          "top_chunks": [
+            "ich-e9-r1:0012",
+            "ich-e9-r1:0022",
+            "ich-e9-r1:0018",
+            "ich-e9-r1:0005",
+            "ich-e9-r1:0021"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q10",
+          "mrr": 0.5,
+          "top_chunks": [
+            "ich-e9-r1:0018",
+            "ich-e9-r1:0007",
+            "ich-e9-r1:0012",
+            "ich-e9-r1:0010",
+            "ich-e9-r1:0009"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q11",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0007",
+            "ich-e9-r1:0008",
+            "ich-e9-r1:0018",
+            "ich-e9-r1:0016",
+            "ich-e9-r1:0009"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q12",
+          "mrr": 0.5,
+          "top_chunks": [
+            "ich-e9-r1:0006",
+            "ich-e9-r1:0009",
+            "ich-e9-r1:0008",
+            "ich-e9-r1:0007",
+            "ich-e9-r1:0005"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q13",
+          "mrr": 0.5,
+          "top_chunks": [
+            "ich-e9-r1:0012",
+            "ich-e9-r1:0007",
+            "ich-e9-r1:0018",
+            "ich-e9-r1:0009",
+            "ich-e9-r1:0006"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q14",
+          "mrr": 0.25,
+          "top_chunks": [
+            "ich-e9-r1:0018",
+            "ich-e9-r1:0019",
+            "ich-e9-r1:0014",
+            "ich-e9-r1:0010",
+            "ich-e9-r1:0023"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q15",
+          "mrr": 0.16666666666666666,
+          "top_chunks": [
+            "ich-e9-r1:0021",
+            "ich-e9-r1:0004",
+            "ich-e9-r1:0020",
+            "ich-e9-r1:0022",
+            "ich-e9-r1:0003"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q16",
+          "mrr": 1.0,
+          "top_chunks": [
+            "ich-e9-r1:0020",
+            "ich-e9-r1:0021",
+            "ich-e9-r1:0023",
+            "ich-e9-r1:0022",
+            "ich-e9-r1:0003"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q17",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-covariates:0002",
+            "fda-covariates:0003",
+            "fda-covariates:0001",
+            "fda-covariates:0008",
+            "fda-covariates:0007"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q18",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-covariates:0003",
+            "fda-covariates:0002",
+            "ich-e9:0039",
+            "fda-covariates:0008",
+            "fda-covariates:0006"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q19",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-covariates:0004",
+            "fda-covariates:0005",
+            "fda-covariates:0006",
+            "ich-e9-r1:0011",
+            "ich-e9:0020"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q20",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-covariates:0004",
+            "fda-covariates:0002",
+            "fda-covariates:0003",
+            "fda-covariates:0006",
+            "fda-covariates:0001"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q21",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-covariates:0003",
+            "ich-e9:0039",
+            "fda-covariates:0001",
+            "fda-covariates:0002",
+            "fda-covariates:0006"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q22",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-covariates:0002",
+            "fda-covariates:0001",
+            "fda-covariates:0003",
+            "fda-covariates:0000",
+            "ich-e9:0039"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q23",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0006",
+            "fda-adaptive:0025",
+            "fda-multiple-endpoints:0007",
+            "fda-multiple-endpoints:0009",
+            "fda-multiple-endpoints:0017"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q24",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0025",
+            "fda-multiple-endpoints:0030",
+            "fda-multiple-endpoints:0029",
+            "fda-multiple-endpoints:0027",
+            "fda-multiple-endpoints:0024"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q25",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-multiple-endpoints:0029",
+            "fda-multiple-endpoints:0022",
+            "fda-multiple-endpoints:0025",
+            "fda-multiple-endpoints:0028",
+            "fda-multiple-endpoints:0024"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q26",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0022",
+            "fda-multiple-endpoints:0023",
+            "fda-multiple-endpoints:0021",
+            "fda-multiple-endpoints:0030",
+            "fda-multiple-endpoints:0024"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q27",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-multiple-endpoints:0006",
+            "fda-multiple-endpoints:0010",
+            "fda-multiple-endpoints:0012",
+            "fda-multiple-endpoints:0005",
+            "fda-multiple-endpoints:0007"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q28",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-multiple-endpoints:0019",
+            "fda-multiple-endpoints:0018",
+            "ich-e9:0039",
+            "fda-multiple-endpoints:0017",
+            "ich-e9:0043"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q29",
+          "mrr": 0.16666666666666666,
+          "top_chunks": [
+            "fda-multiple-endpoints:0015",
+            "fda-multiple-endpoints:0016",
+            "fda-multiple-endpoints:0013",
+            "fda-multiple-endpoints:0014",
+            "fda-multiple-endpoints:0017"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q30",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0023",
+            "fda-multiple-endpoints:0024",
+            "fda-multiple-endpoints:0020",
+            "fda-multiple-endpoints:0022",
+            "ich-e9:0014"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q31",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-multiple-endpoints:0008",
+            "fda-multiple-endpoints:0002",
+            "fda-multiple-endpoints:0009",
+            "fda-multiple-endpoints:0021",
+            "fda-adaptive:0029"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q32",
+          "mrr": 0.14285714285714285,
+          "top_chunks": [
+            "fda-adaptive:0007",
+            "fda-adaptive:0036",
+            "fda-adaptive:0035",
+            "fda-adaptive:0011",
+            "fda-adaptive:0008"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q33",
+          "mrr": 0.25,
+          "top_chunks": [
+            "fda-adaptive:0016",
+            "fda-adaptive:0017",
+            "fda-adaptive:0012",
+            "fda-adaptive:0009",
+            "fda-adaptive:0010"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q34",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0019",
+            "fda-adaptive:0018",
+            "fda-adaptive:0004",
+            "fda-adaptive:0007",
+            "fda-adaptive:0005"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q35",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0022",
+            "fda-adaptive:0021",
+            "fda-adaptive:0005",
+            "fda-adaptive:0019",
+            "fda-adaptive:0018"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q36",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0020",
+            "fda-adaptive:0021",
+            "fda-adaptive:0019",
+            "ich-e9:0015",
+            "fda-adaptive:0018"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q37",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0023",
+            "fda-adaptive:0007",
+            "fda-adaptive:0036",
+            "fda-adaptive:0027",
+            "fda-adaptive:0022"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q38",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-adaptive:0020",
+            "fda-adaptive:0021",
+            "fda-adaptive:0005",
+            "fda-adaptive:0006",
+            "fda-adaptive:0030"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q39",
+          "mrr": 0.5,
+          "top_chunks": [
+            "fda-noninferiority:0036",
+            "fda-noninferiority:0005",
+            "fda-noninferiority:0007",
+            "fda-noninferiority:0008",
+            "fda-noninferiority:0020"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q40",
+          "mrr": 0.0,
+          "top_chunks": [
+            "fda-noninferiority:0040",
+            "fda-noninferiority:0036",
+            "fda-noninferiority:0033",
+            "fda-noninferiority:0034",
+            "fda-noninferiority:0039"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0
+        },
+        {
+          "id": "q41",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-noninferiority:0010",
+            "fda-noninferiority:0014",
+            "fda-noninferiority:0028",
+            "fda-noninferiority:0038",
+            "fda-noninferiority:0027"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q42",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-noninferiority:0003",
+            "fda-noninferiority:0007",
+            "fda-noninferiority:0011",
+            "fda-noninferiority:0038",
+            "fda-noninferiority:0002"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q43",
+          "mrr": 0.2,
+          "top_chunks": [
+            "fda-noninferiority:0035",
+            "fda-noninferiority:0049",
+            "fda-noninferiority:0034",
+            "fda-noninferiority:0048",
+            "fda-noninferiority:0015"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 1.0
+        },
+        {
+          "id": "q44",
+          "mrr": 1.0,
+          "top_chunks": [
+            "fda-noninferiority:0011",
+            "fda-noninferiority:0031",
+            "fda-noninferiority:0010",
+            "fda-noninferiority:0016",
+            "fda-noninferiority:0021"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0
+        }
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "a": "hybrid@w250",
+      "b": "bm25@w250",
+      "metric": "hit@5",
+      "diff": 0.022727272727272728,
+      "ci95": [
+        -0.045454545454545456,
+        0.09090909090909091
+      ]
+    },
+    {
+      "a": "hybrid@w250",
+      "b": "bm25@w250",
+      "metric": "mrr",
+      "diff": 0.0005681818181818162,
+      "ci95": [
+        -0.06723958333333334,
+        0.06951231060606058
+      ]
+    },
+    {
+      "a": "hybrid@w250",
+      "b": "vector@w250",
+      "metric": "hit@5",
+      "diff": 0.022727272727272728,
+      "ci95": [
+        -0.06818181818181818,
+        0.11363636363636363
+      ]
+    },
+    {
+      "a": "hybrid@w250",
+      "b": "vector@w250",
+      "metric": "mrr",
+      "diff": 0.08557900432900432,
+      "ci95": [
+        -0.003446293290043292,
+        0.17441761363636357
+      ]
+    },
+    {
+      "a": "vector@w250",
+      "b": "bm25@w250",
+      "metric": "hit@5",
+      "diff": 0.0,
+      "ci95": [
+        -0.11363636363636363,
+        0.11363636363636363
+      ]
+    },
+    {
+      "a": "vector@w250",
+      "b": "bm25@w250",
+      "metric": "mrr",
+      "diff": -0.0850108225108225,
+      "ci95": [
+        -0.19675865800865805,
+        0.02349431818181814
+      ]
+    },
+    {
+      "a": "hybrid@w500",
+      "b": "bm25@w500",
+      "metric": "hit@5",
+      "diff": -0.022727272727272728,
+      "ci95": [
+        -0.09090909090909091,
+        0.045454545454545456
+      ]
+    },
+    {
+      "a": "hybrid@w500",
+      "b": "bm25@w500",
+      "metric": "mrr",
+      "diff": -0.016378066378066377,
+      "ci95": [
+        -0.09767631673881674,
+        0.06295093795093797
+      ]
+    },
+    {
+      "a": "hybrid@w500",
+      "b": "vector@w500",
+      "metric": "hit@5",
+      "diff": -0.045454545454545456,
+      "ci95": [
+        -0.11363636363636363,
+        0.0
+      ]
+    },
+    {
+      "a": "hybrid@w500",
+      "b": "vector@w500",
+      "metric": "mrr",
+      "diff": 0.11385281385281386,
+      "ci95": [
+        0.043177759740259745,
+        0.18962391774891765
+      ]
+    },
+    {
+      "a": "vector@w500",
+      "b": "bm25@w500",
+      "metric": "hit@5",
+      "diff": 0.022727272727272728,
+      "ci95": [
+        -0.045454545454545456,
+        0.11363636363636363
+      ]
+    },
+    {
+      "a": "vector@w500",
+      "b": "bm25@w500",
+      "metric": "mrr",
+      "diff": -0.13023088023088022,
+      "ci95": [
+        -0.23045680014430012,
+        -0.03321563852813857
+      ]
+    }
+  ]
+}

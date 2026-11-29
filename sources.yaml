@@ -1,0 +1,27 @@
+# Public regulatory guidance indexed by the assistant.
+# The PDFs are downloaded at build time and are not committed to the repository.
+documents:
+  - id: ich-e9
+    title: "ICH E9: Statistical Principles for Clinical Trials (1998)"
+    short: "ICH E9"
+    url: "https://database.ich.org/sites/default/files/E9_Guideline.pdf"
+  - id: ich-e9-r1
+    title: "ICH E9(R1) Addendum: Estimands and Sensitivity Analysis in Clinical Trials (2019)"
+    short: "ICH E9(R1)"
+    url: "https://database.ich.org/sites/default/files/E9-R1_Step4_Guideline_2019_1203.pdf"
+  - id: fda-covariates
+    title: "FDA Guidance: Adjusting for Covariates in Randomized Clinical Trials for Drugs and Biological Products (2023)"
+    short: "FDA Covariate Adjustment"
+    url: "https://www.fda.gov/media/148910/download"
+  - id: fda-multiple-endpoints
+    title: "FDA Guidance: Multiple Endpoints in Clinical Trials (2022)"
+    short: "FDA Multiple Endpoints"
+    url: "https://www.fda.gov/media/162416/download"
+  - id: fda-adaptive
+    title: "FDA Guidance: Adaptive Design Clinical Trials for Drugs and Biologics (2019)"
+    short: "FDA Adaptive Designs"
+    url: "https://www.fda.gov/media/78495/download"
+  - id: fda-noninferiority
+    title: "FDA Guidance: Non-Inferiority Clinical Trials to Establish Effectiveness (2016)"
+    short: "FDA Non-Inferiority"
+    url: "https://www.fda.gov/media/78504/download"

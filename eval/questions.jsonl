@@ -1,0 +1,44 @@
+{"id": "q01", "question": "In ICH E9, which analysis set is meant to be as complete as possible and as close as possible to the intention-to-treat ideal?", "doc_id": "ich-e9", "gold_pages": [26]}
+{"id": "q02", "question": "If a confirmatory trial uses a one-sided test, what Type I error level does ICH E9 suggest?", "doc_id": "ich-e9", "gold_pages": [29]}
+{"id": "q03", "question": "What is blinding (masking) supposed to protect against in a clinical trial?", "doc_id": "ich-e9", "gold_pages": [12]}
+{"id": "q04", "question": "What does ICH E9 say about how large the number of subjects in a trial should be?", "doc_id": "ich-e9", "gold_pages": [20]}
+{"id": "q05", "question": "Why might randomisation be stratified by prognostic factors?", "doc_id": "ich-e9", "gold_pages": [14]}
+{"id": "q06", "question": "When can a surrogate variable be used as the primary variable?", "doc_id": "ich-e9", "gold_pages": [11]}
+{"id": "q07", "question": "How should the margin be chosen for an equivalence or non-inferiority trial according to ICH E9?", "doc_id": "ich-e9", "gold_pages": [19, 20]}
+{"id": "q08", "question": "Which attributes need to be specified to describe an estimand?", "doc_id": "ich-e9-r1", "gold_pages": [7]}
+{"id": "q09", "question": "How does the estimands addendum define an intercurrent event?", "doc_id": "ich-e9-r1", "gold_pages": [7, 22]}
+{"id": "q10", "question": "Under the treatment policy strategy, how is the occurrence of an intercurrent event handled?", "doc_id": "ich-e9-r1", "gold_pages": [9]}
+{"id": "q11", "question": "What scenario is envisaged when a hypothetical strategy is used for an intercurrent event?", "doc_id": "ich-e9-r1", "gold_pages": [9]}
+{"id": "q12", "question": "When is an intercurrent event incorporated into the definition of the variable itself?", "doc_id": "ich-e9-r1", "gold_pages": [10]}
+{"id": "q13", "question": "What is the 'while on treatment' strategy for intercurrent events?", "doc_id": "ich-e9-r1", "gold_pages": [10]}
+{"id": "q14", "question": "What target population does a principal stratum strategy use?", "doc_id": "ich-e9-r1", "gold_pages": [11]}
+{"id": "q15", "question": "What is the role of sensitivity analysis under the estimands framework?", "doc_id": "ich-e9-r1", "gold_pages": [17]}
+{"id": "q16", "question": "What is a supplementary analysis and how is it different from a sensitivity analysis?", "doc_id": "ich-e9-r1", "gold_pages": [19]}
+{"id": "q17", "question": "Why can adjusting for prognostic baseline covariates improve a randomized trial's analysis?", "doc_id": "fda-covariates", "gold_pages": [6]}
+{"id": "q18", "question": "Should a covariate-adjusted analysis include variables measured after randomization?", "doc_id": "fda-covariates", "gold_pages": [5]}
+{"id": "q19", "question": "What is an unconditional treatment effect, such as the average treatment effect?", "doc_id": "fda-covariates", "gold_pages": [7]}
+{"id": "q20", "question": "Which standard error does FDA suggest for covariate-adjusted models without treatment-by-covariate interactions?", "doc_id": "fda-covariates", "gold_pages": [7]}
+{"id": "q21", "question": "How many covariates should be adjusted for relative to the sample size?", "doc_id": "fda-covariates", "gold_pages": [7]}
+{"id": "q22", "question": "Does the covariate adjustment guidance expect the covariates and analysis to be specified in advance?", "doc_id": "fda-covariates", "gold_pages": [5, 6]}
+{"id": "q23", "question": "What must sponsors specify in advance to control the Type I error rate across multiple endpoints?", "doc_id": "fda-multiple-endpoints", "gold_pages": [8]}
+{"id": "q24", "question": "How does the fixed-sequence method test a set of endpoints?", "doc_id": "fda-multiple-endpoints", "gold_pages": [23]}
+{"id": "q25", "question": "How does the Bonferroni method split alpha across endpoints?", "doc_id": "fda-multiple-endpoints", "gold_pages": [21]}
+{"id": "q26", "question": "How does the Holm procedure work and why is it less conservative than Bonferroni?", "doc_id": "fda-multiple-endpoints", "gold_pages": [21]}
+{"id": "q27", "question": "What happens to the Type II error rate when two endpoints must both succeed for approval?", "doc_id": "fda-multiple-endpoints", "gold_pages": [11]}
+{"id": "q28", "question": "What is the graphical approach to multiplicity adjustment?", "doc_id": "fda-multiple-endpoints", "gold_pages": [16]}
+{"id": "q29", "question": "Can results on the components of a composite endpoint support separate claims for those components?", "doc_id": "fda-multiple-endpoints", "gold_pages": [9]}
+{"id": "q30", "question": "What is the Hochberg procedure and when is it appropriate?", "doc_id": "fda-multiple-endpoints", "gold_pages": [22]}
+{"id": "q31", "question": "What are exploratory endpoints in the multiple endpoints guidance?", "doc_id": "fda-multiple-endpoints", "gold_pages": [9, 10]}
+{"id": "q32", "question": "How does FDA define an adaptive clinical trial design?", "doc_id": "fda-adaptive", "gold_pages": [6]}
+{"id": "q33", "question": "Does re-estimating sample size from non-comparative interim data inflate the Type I error rate?", "doc_id": "fda-adaptive", "gold_pages": [11]}
+{"id": "q34", "question": "What is an adaptive enrichment design?", "doc_id": "fda-adaptive", "gold_pages": [8, 18, 19]}
+{"id": "q35", "question": "What is response-adaptive randomization and why might it help enrollment?", "doc_id": "fda-adaptive", "gold_pages": [8, 21]}
+{"id": "q36", "question": "How can treatment arms be dropped or selected adaptively in a confirmatory trial?", "doc_id": "fda-adaptive", "gold_pages": [19, 20]}
+{"id": "q37", "question": "Why are clinical trial simulations important when designing complex adaptive trials?", "doc_id": "fda-adaptive", "gold_pages": [21, 22, 24]}
+{"id": "q38", "question": "What is a seamless design that combines dose selection and confirmation of efficacy?", "doc_id": "fda-adaptive", "gold_pages": [20]}
+{"id": "q39", "question": "What is the non-inferiority margin M1?", "doc_id": "fda-noninferiority", "gold_pages": [8]}
+{"id": "q40", "question": "What is the margin M2 and how is it related to M1?", "doc_id": "fda-noninferiority", "gold_pages": [10]}
+{"id": "q41", "question": "What is the constancy assumption in a non-inferiority trial?", "doc_id": "fda-noninferiority", "gold_pages": [12]}
+{"id": "q42", "question": "What does it mean for a non-inferiority trial to have assay sensitivity?", "doc_id": "fda-noninferiority", "gold_pages": [5]}
+{"id": "q43", "question": "How does the synthesis method differ from the fixed-margin method?", "doc_id": "fda-noninferiority", "gold_pages": [18, 22]}
+{"id": "q44", "question": "What is historical evidence of sensitivity to drug effects?", "doc_id": "fda-noninferiority", "gold_pages": [15]}
